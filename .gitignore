@@ -1,0 +1,20 @@
+# Jupyter runtime and checkpoints
+.jupyter/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Data and runtime outputs
+samples/
+run/
+run.publicfs-link-backup
+
+# Backup notebooks
+*.backup_before_optimization_*.ipynb
+
+# Model and data artifacts
+*.parquet
+*.pt
+*.pkl
+*.sqlite
+kernel-*.json
+nbserver-*
